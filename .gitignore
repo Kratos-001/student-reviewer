@@ -1,0 +1,15 @@
+# Environment variables — never commit API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# React build artifacts
+frontend/node_modules/
+frontend/build/
+
+# macOS
+.DS_Store
